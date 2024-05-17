@@ -1,0 +1,55 @@
+=head1 Mod Identification
+
+Origami has a feature to identify installed mods.
+This does not work if the mod does not have the proper identification file.
+The file must be a .txt.
+
+This Wiki will have a mod list that is open to everyone, please add your mod and you will get a unique mod ID after it's legitimacy is confirmed, which is a 6 digit hexadecimal number starting at 000000. and ending at FFFFFF. The Unique ID is not required, however mods that have it will be considered verified by Origami. This also provides a unique color for all verified mods that may be used in future versions of the modloader.
+
+A mod type is what your mod does, currently there are three types of mods. 
+
+reskin: A texture pack that changes the assets in the game to provide a unique look.
+
+data_pack: A mod that adds or modifies features of the game.
+
+full_Mod: A combination of the above that adds entirely new aspects to the game
+
+=head2 ID File
+
+The first line of the file should look like this:
+
+C<mod_name = [NAME OF MOD], mod_unique_id = [UNIQUE ID], mod_type = [MOD TYPE]>
+
+This is the primary information that will be displayed in the modloader.
+
+The second line should look like this:
+
+C<mod_author = [NAME OF PRIMARY CREATOR/DIRECTOR], mod_collaborators = [NAMES OF OTHER CREATORS]>
+
+This information will be displayed in the "authors" tab when looking at the mod.
+
+The rest of the file can be whatever. Users can open this file from the loader, so it is recommended that mod creators add a description of their mod.
+
+=head2 Mod Folder
+
+The mod folder can have any name, it is recommended to make it the name of the mod.
+
+Inside the folder should be the ID file, as well as two other folders.
+
+=head1 
+modpack: This folder has the compiled .pck archives of the mod. Assets and scripts.
+
+modcore: For the modded 'paper_lily_ch1.x86_64', 'Paper Lily Chapter 1.pck', or other such file.
+
+=head2 DON'T
+
+DO NOT DO THE FOLLOWING:
+
+- Have any uncompiled assets
+
+- Modify the original 'ch100.pck', 'core00.pck', or translations. (Unless: it is absolutely necessary or it is required for a reskin to work.)
+
+- Have any unnecessary files in 'modpack' or 'modcore'
+
+
+
