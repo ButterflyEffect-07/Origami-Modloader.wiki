@@ -18,7 +18,7 @@ full_Mod: A combination of the above that adds entirely new aspects to the game
 
 The first line of the file should look like this:
 
-C<mod_name = [NAME OF MOD], mod_unique_id = [UNIQUE ID], mod_type = [MOD TYPE]>
+C<mod_name = [NAME OF MOD], mod_unique_id = [UNIQUE ID], mod_type = [MOD TYPE], game = [GAME]>
 
 This is the primary information that will be displayed in the modloader.
 
